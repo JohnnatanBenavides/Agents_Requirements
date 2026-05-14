@@ -1,0 +1,1 @@
+{"client": "Global Bank Corp", "pipeline_id": "PIPE-2026-X88", "version": "1.0.1", "features": [{"id": "F1", "name": "Login Social", "desc": "Login con Google y Apple ID"}, {"id": "F2", "name": "MFA", "desc": "Multi-factor Authentication"}], "scenarios": [{"name": "Prueba MFA", "iso_attribute": "Security"}, {"name": "Carga Login", "iso_attribute": "Performance Efficiency"}]}
